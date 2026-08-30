@@ -1,0 +1,23 @@
+{
+  "name": "dsh-cron-manager",
+  "version": "0.1.0",
+  "description": "定时任务管理插件",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "lint": "eslint src/ --ext .ts,.tsx",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["dsh", "cron", "plugin"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "tsdown": "^0.8.0",
+    "typescript": "^5.4.5"
+  }
+}
