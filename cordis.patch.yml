@@ -1,5 +1,10 @@
-name: dsh-cron-manager
-version: 0.1.0
-description: 定时任务管理插件
-main: dist/index.js
-types: dist/index.d.ts
+# dsh-cron-manager bundle layer: inserts the host tool plugin into a profile's
+# layer stack. Install with:
+#   npx -y @deepseek-ai/dsh plugin --profile web add @qingshanjiluo/dsh-cron-manager
+- insert:
+    - id: cron-manager
+      name: '@qingshanjiluo/dsh-cron-manager'
+      config:
+        defaultZone: UTC
+        defaultCount: 5
+        maxCount: 50

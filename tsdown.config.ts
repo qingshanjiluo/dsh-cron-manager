@@ -1,9 +1,13 @@
-import { defineConfig } from 'tsdown';
+import { defineConfig } from 'tsdown'
 
 export default defineConfig({
-  entry: ['src/index.ts'],
-  format: ['esm', 'cjs'],
+  entry: { index: 'src/index.ts' },
+  outDir: 'lib',
+  format: ['esm'],
+  platform: 'node',
+  target: 'es2022',
+  external: [/^@deepseek-ai\//, /^node:/],
   dts: true,
   clean: true,
-  splitting: false,
-});
+  tsconfig: 'tsconfig.json',
+})
